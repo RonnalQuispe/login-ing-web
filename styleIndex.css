@@ -1,0 +1,109 @@
+body {
+    margin: 0;  
+    background-color: var(--input-bg);
+}
+.login-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    height: 100vh;
+    width: 100%;
+}
+.brand-panel {
+    background-color:#004dbd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.brand-panel h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+.form-panel {
+    background-color: var(--bg-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+.form-container {
+    width: 100%;
+    max-width: 400px;
+}
+.form-container h2 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+    font-weight: 400; 
+    color: #000000;
+}
+.form-container h2 span {
+    font-weight: 800; 
+}
+.form-container p {
+    color: #1a1a1a49;
+}
+.input-group {
+    margin-bottom: 20px;
+}
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: var(--input-bg);
+    box-sizing: border-box;
+}
+.forgot-link {
+    display: block;
+    text-align: right;
+    font-size: 0.8rem;
+    color: #004dbd;
+    text-decoration: none;
+    padding: 10px ;
+}
+.btn-sign-in {
+    width: 100%;
+    padding: 14px;
+    background-color:#004dbd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;   
+}
+.btn-sign-in:hover {
+    background-color: #224b887c;
+    color: #000;
+}
+@media (max-width: 768px) {
+    .login-wrapper {
+        grid-template-columns: 1fr; 
+    }
+
+    .brand-panel {
+        display: none; 
+    }
+    
+    .form-panel {
+        padding: 20px;
+    }
+}
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+#togglePassword {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
